@@ -1,5 +1,9 @@
 # Design Reference Taste Extraction Skill for Gemini
 
+![Animated demo](demo.gif)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A design reference taste extraction skill for Gemini that extracts design taste rules from reference images an agent can apply without copying.
 
 This design reference taste extraction is for creators and builders who use Gemini and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable design reference taste extraction workflow instead of improvising each time.
